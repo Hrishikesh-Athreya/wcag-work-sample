@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8" />
+  <title>Home – Civic Library</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="home.js"></script>
+</head>
+<body data-theme="default">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Global announcers -->
+  <div id="announce" class="visually-hidden" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <header class="site-header" role="banner">
+    <div class="container topbar">
+      <div class="brand"><span aria-hidden="true">📚</span> Civic Library</div>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="events.html">Events</a>
+        <a href="join.html">Join</a>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" class="btn" type="button" aria-pressed="false">
+          <span aria-hidden="true">🎨</span>
+          <span>High contrast</span>
+        </button>
+        <button id="motionToggle" class="btn" type="button" aria-pressed="false">
+          <span aria-hidden="true">🎬</span>
+          <span>Reduce motion</span>
+        </button>
+        <a class="help-link" href="/contact.html">Contact / Help</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dismissible banner (slides down) -->
+  <div id="banner" class="banner" role="region" aria-labelledby="banner-title">
+    <div class="container banner__inner">
+      <p id="banner-title"><strong>Notice:</strong> The library will be closed on Monday for maintenance.</p>
+      <button id="dismissBanner" class="btn btn--subtle" type="button" aria-label="Dismiss announcement">
+        <span aria-hidden="true">×</span>
+        <span class="visually-hidden">Dismiss</span>
+      </button>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container" aria-labelledby="welcome">
+      <div class="hero__content">
+        <h1 id="welcome">Welcome to Civic Library</h1>
+        <p class="lede">Borrow books, attend events, and access community resources—online and in person.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="catalog.html">Search the catalog</a>
+          <a class="btn btn--ghost" href="join.html">Get a library card</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick links -->
+    <section class="container" aria-labelledby="quick">
+      <h2 id="quick">Quick links</h2>
+      <ul class="cards">
+        <li>
+          <a class="card" href="events.html#this-week">
+            <span class="card__title">This week's events</span>
+            <span class="card__desc">Talks, clubs, story time</span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="catalog.html#new">
+            <span class="card__title">New arrivals</span>
+            <span class="card__desc">Latest books & media</span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="join.html#benefits">
+            <span class="card__title">Membership perks</span>
+            <span class="card__desc">Printing, rooms, devices</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- News -->
+    <section class="container" aria-labelledby="news">
+      <h2 id="news">News</h2>
+      <article class="news">
+        <h3 id="news-1">New study rooms</h3>
+        <p>Reserve free study rooms—now with assistive listening systems.</p>
+        <a href="news/rooms.html" class="btn btn--subtle">
+          Learn more<span class="visually-hidden"> about new study rooms</span>
+        </a>
+      </article>
+    </section>
+  </main>
+
+  <aside class="container" aria-label="Library information">
+    <section aria-labelledby="hours">
+      <h2 id="hours">Hours</h2>
+      <dl class="hours-list">
+        <dt>Monday – Friday</dt>
+        <dd>9:00 AM – 6:00 PM</dd>
+        <dt>Saturday</dt>
+        <dd>10:00 AM – 4:00 PM</dd>
+        <dt>Sunday</dt>
+        <dd>Closed</dd>
+      </dl>
+    </section>
+  </aside>
+
+  <!-- Back to top link -->
+  <div class="container">
+    <a href="#top" class="back-to-top">
+      <span aria-hidden="true">↑</span> Back to top
+    </a>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/accessibility.html">Accessibility</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2025 Civic Library. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
